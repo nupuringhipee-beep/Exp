@@ -9,7 +9,7 @@ def get_students():
 
 
 def main():
-    print("Student Management System version 2")
+    print("School Management System version 2")
 
     students = get_students()
 
@@ -22,5 +22,4 @@ if __name__ == "__main__":
 
 
 ~
-
 
