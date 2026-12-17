@@ -9,7 +9,7 @@ def get_students():
 
 
 def main():
-    print("School Management System version 2")
+    print("Student Management System version 2")
 
     students = get_students()
 
